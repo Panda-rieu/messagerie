@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProjectD — Fujiwara</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="rain"></canvas>
+
+  <div class="container">
+    <h1>ProjectD</h1>
+    <h2>Messages à F.Fujiwara</h2>
+
+    <form id="msgForm">
+      <input type="text" id="subject" placeholder="Objet du message" required>
+      <textarea id="message" rows="4" placeholder="Écris ton message ici..." required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+
+    <h2>📩 Messages reçus</h2>
+    <div id="messages"></div>
+  </div>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
